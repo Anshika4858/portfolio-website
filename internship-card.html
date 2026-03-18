@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3rd Column Grid Card - Internship</title>
+  <link rel="stylesheet" href="https://cdn.tailwindcss.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    .internship-card {
+      background: linear-gradient(145deg, #1e293b, #334155);
+      border: 2px solid rgba(59, 130, 246, 0.3);
+      border-radius: 16px;
+      padding: 1.5rem;
+      text-align: center;
+      transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      position: relative;
+      overflow: hidden;
+    }
+    .internship-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.1), transparent);
+      transition: left 0.5s;
+    }
+    .internship-card:hover {
+      transform: translateY(-12px) scale(1.02);
+      border-color: rgba(59, 130, 246, 0.6);
+      box-shadow: 0 25px 50px -12px rgba(59, 130, 246, 0.4), 0 0 0 1px rgba(59, 130, 246, 0.2);
+    }
+    .internship-card:hover::before {
+      left: 100%;
+    }
+    .badge {
+      background: linear-gradient(45deg, #3b82f6, #1d4ed8);
+      color: white;
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 1rem;
+      display: inline-block;
+    }
+    .title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: white;
+      margin-bottom: 0.5rem;
+      line-height: 1.2;
+    }
+    .verified-section {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-top: 1rem;
+      color: #10b981;
+    }
+    .verified-icon {
+      font-size: 1.125rem;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-slate-900 to-indigo-900 min-h-screen p-8 flex items-center justify-center">
+  <div class="w-full max-w-sm">
+    <div class="internship-card">
+      <div class="badge">Data Science</div>
+      <div class="title">Internship at Tamizhan Skills</div>
+      <div class="verified-section">
+        <i class="fas fa-check-circle verified-icon"></i>
+        <span class="text-sm font-semibold">June–July 2025</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
